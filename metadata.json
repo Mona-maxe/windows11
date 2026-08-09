@@ -1,0 +1,6 @@
+{
+  "name": "خزانة نرمين - Nermine's Personal Space",
+  "description": "مساحة رقمية منظمة ومجلة شخصية لنرمين لإدارة ملابسها، مذكراتها، أهدافها اليومية، وروتين عنايتها الشخصية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
